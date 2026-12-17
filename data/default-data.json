@@ -1,0 +1,63 @@
+
+{
+  "consignees": [
+    {
+      "id": 1,
+      "name": "Unilever Pakistan Foods Limited",
+      "ntn": "0712345-6",
+      "stn": "3277876543211"
+    },
+    {
+      "id": 2,
+      "name": "Unilever Pakistan Limited",
+      "ntn": "0712399-2",
+      "stn": "3277876543222"
+    },
+    {
+      "id": 3,
+      "name": "Shirazi Trading Company",
+      "ntn": "1234567-8",
+      "stn": "1234567890123"
+    }
+  ],
+  "agents": [
+    {
+      "id": 1,
+      "company": "ABC Clearing Agency",
+      "contacts": [
+        {
+          "id": 1,
+          "name": "Ali Ahmed",
+          "mobile": "03001234567"
+        },
+        {
+          "id": 2,
+          "name": "Usman Khan",
+          "mobile": "03217654321"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "company": "ABC Logistics & Clearing",
+      "contacts": [
+        {
+          "id": 3,
+          "name": "Ahmed Raza",
+          "mobile": "03339876543"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "company": "XYZ Clearing Services",
+      "contacts": [
+        {
+          "id": 4,
+          "name": "Bilal Hussain",
+          "mobile": "03451112233"
+        }
+      ]
+    }
+  ]
+}

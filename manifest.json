@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "LCL Quick Search",
+  "version": "1.0.0",
+  "description": "Quickly search Consignee and Clearing Agent information.",
+  "permissions": [
+    "storage",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LCL Quick Search"
+  }
+}
