@@ -6,7 +6,9 @@ window.LCLStorage = {
     const existing = await chrome.storage.local.get(DB_KEY);
     if (existing[DB_KEY]) return existing[DB_KEY];
 
-    const response = await fetch(chrome.runtime.getURL("data/default-data.json"));
+    const response = await fetch(
+      chrome.runtime.getURL("data/default-data.json"),
+    );
     if (!response.ok) throw new Error("Unable to load default database.");
 
     const defaultData = await response.json();
@@ -16,7 +18,7 @@ window.LCLStorage = {
 
   async getAll() {
     const result = await chrome.storage.local.get(DB_KEY);
-    return result[DB_KEY] || await this.initialize();
+    return result[DB_KEY] || (await this.initialize());
   },
 
   async saveAll(data) {
@@ -27,5 +29,5 @@ window.LCLStorage = {
   async reset() {
     await chrome.storage.local.remove(DB_KEY);
     return await this.initialize();
-  }
+  },
 };
